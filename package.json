@@ -1,0 +1,11 @@
+{
+  "name": "event-booking-system-root",
+  "version": "1.0.0",
+  "description": "Root package for Event Booking System",
+  "scripts": {
+    "install-backend": "cd backend && npm install",
+    "start": "cd backend && npm start",
+    "dev": "cd backend && npm run dev",
+    "seed": "cd backend && npm run seed"
+  }
+}
